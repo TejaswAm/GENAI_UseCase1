@@ -1,4 +1,4 @@
-API_KEY = "abcd1234"
+API_KEY = "abcd124"
 
 def run(cmd):
     return eval(cmd)
